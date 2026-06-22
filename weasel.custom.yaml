@@ -1,0 +1,70 @@
+customization:
+  distribution_code_name: Weasel
+  distribution_version: 0.17.4
+  generator: "Weasel::UIStyleSettings"
+  modified_time: "Mon Jun 22 21:40:00 2026"
+  rime_version: 1.13.1
+patch:
+  # [preset_color_schemes]
+  # 配色设定
+  "preset_color_schemes/lost_temple_shadow":
+    name: 孤寺影／Lost Temple · Shadow           # 方案设置中显示的配色名称
+    author: "景修 <928786745@qq.com>"          # 配色作者名称
+    # color_format: abgr                       # 颜色格式：argb；rgba；abgr（默认）
+
+    # 默认配色
+    text_color: 0xe8f3f6                     # 文字
+    shadow_color: 0x45000000                 # 阴影
+    label_color: 0xffffff                    # 标签
+    comment_text_color: 0xbd77eebb           # 注释
+    border_color: 0x30444444                 # 边框
+    back_color: 0xe6444444                   # 背景
+
+    # 非高亮候选项配色
+    candidate_back_color: 0x00f9f9f9         # 背景
+    # candidate_border_color:                  # 边框
+    # candidate_shadow_color:                  # 阴影
+    # candidate_text_color:                    # 文字
+
+    # 高亮区域配色
+    hilited_text_color: 0x82e6ca             # 文字
+    hilited_back_color: 0x45222222           # 背景
+    # hilited_shadow_color:                    # 阴影
+
+    # 选中的候选区域配色
+    hilited_mark_color: 0x82e6ca             # 标签前的标记
+    hilited_label_color: 0x1a1a1a            # 标签
+    # hilited_comment_text_color:              # 注释
+    hilited_candidate_text_color: 0x000000   # 文字
+    # hilited_candidate_border_color:          # 边框
+    hilited_candidate_back_color: 0x9982e6ca # 背景
+    # hilited_candidate_shadow_color:          # 阴影
+
+    # inline_preedit: false 时翻页箭头颜色；不设置则不显示箭头
+    # nextpage_color:                          # 下一页
+    # prevpage_color:                          # 上一页
+
+  # [menu]
+  # "menu/page_size": 10                       # 每页候选项数量
+
+  # [style]
+  "style/color_scheme": lost_temple_shadow      # 默认配色方案
+
+  # 全局字体
+  "style/font_face": "Microsoft YaHei"       # 全局字体
+  "style/label_font_face": "Microsoft YaHei" # 标签字体
+  "style/comment_font_face": "Microsoft YaHei" # 注释字体
+  "style/font_point": 14                     # 全局字体字号
+  "style/label_font_point": 14               # 标签字体字号
+  "style/comment_font_point": 14             # 注释字体字号
+
+  # [style/layout]
+  "style/layout/align_type": bottom          # 标签、候选文字、注解文字的相对对齐方式
+  "style/layout/min_width": 50               # 候选框最小宽度
+  "style/layout/border_width": 1             # 边框宽度；又名 border
+  "style/layout/candidate_spacing": 4        # 候选项之间的间距
+  "style/layout/hilite_padding": 4           # 高亮区域和内部文字的间距
+  "style/layout/shadow_radius": 6            # 阴影区域半径
+  "style/layout/shadow_offset_x": 6          # 阴影左右偏移距离
+  "style/layout/shadow_offset_y": 8          # 阴影上下偏移距离
+  "style/layout/corner_radius": 5            # 候选窗口圆角半径
