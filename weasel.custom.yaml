@@ -2,7 +2,7 @@ customization:
   distribution_code_name: Weasel
   distribution_version: 0.17.4
   generator: "Weasel::UIStyleSettings"
-  modified_time: "Mon Jun 22 21:40:00 2026"
+  modified_time: "Mon Jun 22 23:20:00 2026"
   rime_version: 1.13.1
 patch:
   # [preset_color_schemes]
@@ -44,8 +44,11 @@ patch:
     # nextpage_color:                          # 下一页
     # prevpage_color:                          # 上一页
 
-  # [menu]
-  # "menu/page_size": 10                       # 每页候选项数量
+  # `menu` is a core/schema configuration namespace, read primarily by Librime, so its settings
+  # belong in `default.yaml`, `default.custom.yaml`, `<schema>.schema.yaml`, or `<schema>.custom.yaml`
+  # In short, `menu/*` is not Weasel UI (frontend) configuration;
+  # it is Rime engine/schema (backend) configuration, should be avoided in `weasel.custom.yaml` and `weasel.yaml`
+  # see: https://github.com/rime/weasel/issues/1701
 
   # [style]
   "style/color_scheme": lost_temple_shadow      # 默认配色方案
